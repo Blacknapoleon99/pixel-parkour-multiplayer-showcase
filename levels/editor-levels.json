@@ -1,0 +1,28 @@
+{
+  "levels": [
+    {
+      "id": "1",
+      "label": "Level 1",
+      "fileName": "level1.authoring.json",
+      "createdAt": "2026-03-21T19:45:30.426Z",
+      "updatedAt": "2026-03-21T20:30:15.494Z",
+      "isPrimary": true
+    },
+    {
+      "id": "2",
+      "label": "Level 2 - Greenland",
+      "fileName": "level2.greenland.authoring.json",
+      "createdAt": "2026-03-22T13:30:00.000Z",
+      "updatedAt": "2026-03-24T05:12:55.467Z",
+      "isPrimary": false
+    },
+    {
+      "id": "3",
+      "label": "Level 3 - Canada",
+      "fileName": "level3.canada.authoring.json",
+      "createdAt": "2026-03-24T12:00:00.000Z",
+      "updatedAt": "2026-03-24T12:00:00.000Z",
+      "isPrimary": false
+    }
+  ]
+}

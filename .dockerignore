@@ -1,0 +1,57 @@
+.git
+.github
+.render
+node_modules
+dist
+output
+generated
+backups
+tmp-dev-server.log
+tmp-dev-server.err.log
+dev-server.log
+run-server.log
+.external-devserver.pid
+npm-debug.log
+docs
+motion
+stitch
+tools
+*.mov
+Characterplayer voicelines
+newvoicelinesforlevel2greenland
+AirStrike.mp4
+level2introdanishgreenland.mp4
+Level3 intro.mp4
+new bakcgroundforiranrunner.mp4
+level1musiclevelnormal.mp3
+danishlevel2music.mp3
+Jefe de 16 Bits.mp3
+Iranrunnerofficiallogo.png
+caracas.jpg
+marciorubiu.png
+pixeldanishpolarbearman.png
+pixellab-A-irna-missille-launcher-that--1774041232971.png
+pixellab-Pixel-art-character-sprite--fi-1774063617351.png
+pixellab-Pixel-art-weapon-sprite-for-a--1774128708937.png
+pixellab-Pixel-art-weapon-sprite-for-a--1774128992385.png
+pixellab-A-missile-that-spawns-out-of-t-1774045290044.png
+pixellab-Create-a-Rifle-with-a-scope-on-1774049714091.png
+pixellab-A-f-35-aircraft-fighter-jet----1774050289627.png
+pixellab-A-vibrating-missile-that-spawn-1774048591304.png
+pixellab-A-bullet-spawning-that-has-a-s-1774050818783.png
+pixellab-Pixel-art-weapon-and-trap-spri-1774148771413.png
+pixel fish proijectile.png
+pixel effect sprite for fish projectil.png
+pretzelbombforlevel2boss.png
+Golfball projectile with animation.png
+golfballanimationsheetspritee.png
+freesound_community-battle-rifle-42734.mp3
+fishmissileflyingsound.mp3
+fishhittingsoundfrompolarbearman.mp3
+49053354-rocket-launcher-307512.mp3
+Predator_missile_explosion.mov
+public/video/bombplaneairstrikeeffcet.mov
+public/video/predator-missile-explosion-source.mov
+public/video/plane-test.mp4
+public/video/american-flag-menu.mp4
+public/backgrounds/greenland-panorama-source.jpg

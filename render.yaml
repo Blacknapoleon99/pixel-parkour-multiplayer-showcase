@@ -1,0 +1,50 @@
+services:
+  - type: web
+    name: iranrunner-live
+    runtime: node
+    region: frankfurt
+    plan: starter
+    numInstances: 1
+    autoDeployTrigger: off
+    buildCommand: npm ci && npm run build
+    startCommand: npm run start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: TRUST_PROXY
+        value: "1"
+      - key: BACKEND_MODE
+        value: live
+      - key: BACKEND_TARGET
+        value: supabase
+      - key: VITE_BACKEND_MODE
+        value: live
+      - key: VITE_BACKEND_TARGET
+        value: supabase
+      - key: APP_URL
+        sync: false
+      - key: ALLOWED_ORIGIN
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: VITE_SUPABASE_URL
+        sync: false
+      - key: VITE_SUPABASE_ANON_KEY
+        sync: false
+      - key: VITE_SUPPORT_EMAIL
+        value: Blacknapoleon99@gmail.com
+      - key: VITE_STRIPE_CHECKOUT_ENABLED
+        sync: false
+      - key: SUPPORT_EMAIL
+        value: Blacknapoleon99@gmail.com
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false

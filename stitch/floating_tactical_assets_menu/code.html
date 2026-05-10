@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "outline-variant": "#44474e",
+              "primary-fixed": "#ffdad9",
+              "surface-container-low": "#1a1c20",
+              "on-tertiary-container": "#0097a8",
+              "primary": "#ffb3b3",
+              "secondary-container": "#294687",
+              "on-secondary-fixed-variant": "#274484",
+              "tertiary-fixed-dim": "#00daf3",
+              "background": "#111318",
+              "on-tertiary-fixed-variant": "#004f58",
+              "surface-tint": "#ffb3b3",
+              "inverse-primary": "#bd082f",
+              "secondary-fixed": "#dae2ff",
+              "surface-variant": "#333539",
+              "surface-bright": "#37393e",
+              "on-secondary-fixed": "#001946",
+              "secondary-fixed-dim": "#b1c5ff",
+              "on-error": "#690005",
+              "on-tertiary-fixed": "#001f24",
+              "error": "#ffb4ab",
+              "surface": "#111318",
+              "on-background": "#e2e2e8",
+              "surface-container-lowest": "#0c0e12",
+              "on-secondary": "#072d6c",
+              "tertiary": "#00daf3",
+              "on-primary": "#680015",
+              "tertiary-container": "#00262b",
+              "primary-fixed-dim": "#ffb3b3",
+              "tertiary-fixed": "#9cf0ff",
+              "primary-container": "#4b000c",
+              "surface-container": "#1e2024",
+              "on-surface-variant": "#c4c6cf",
+              "on-tertiary": "#00363d",
+              "error-container": "#93000a",
+              "on-error-container": "#ffdad6",
+              "on-secondary-container": "#9cb7ff",
+              "secondary": "#b1c5ff",
+              "outline": "#8e9099",
+              "surface-container-highest": "#333539",
+              "surface-container-high": "#282a2e",
+              "inverse-on-surface": "#2f3035",
+              "surface-dim": "#111318",
+              "on-primary-container": "#fb4154",
+              "on-surface": "#e2e2e8",
+              "inverse-surface": "#e2e2e8",
+              "on-primary-fixed-variant": "#920021",
+              "on-primary-fixed": "#400009"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Inter"],
+              "label": ["Space Grotesk"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .scanline-overlay {
+            background: linear-gradient(to bottom, transparent 50%, rgba(0, 0, 0, 0.1) 50%);
+            background-size: 100% 4px;
+            pointer-events: none;
+        }
+        .micro-grid {
+            background-image: radial-gradient(rgba(177, 197, 255, 0.05) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        .glass-panel {
+            backdrop-filter: blur(12px);
+            background: linear-gradient(135deg, rgba(26, 28, 32, 0.8), rgba(12, 14, 18, 0.9));
+        }
+        .tactile-button {
+            transition: all 0.1s ease;
+        }
+        .tactile-button:active {
+            transform: translateY(2px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-[#0c0e12] text-on-background font-body selection:bg-tertiary selection:text-on-tertiary overflow-hidden">
+<!-- Background Layer -->
+<div class="fixed inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-[#111318] via-[#0c0e12] to-[#08090b]"></div>
+<div class="absolute inset-0 micro-grid"></div>
+<div class="absolute inset-0 scanline-overlay"></div>
+</div>
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 py-3 bg-[#111318]/80 backdrop-blur-md border-b-2 border-[#294687]/30 shadow-[0_4px_20px_rgba(0,33,71,0.5)]">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="terminal">terminal</span>
+<h1 class="font-headline font-black tracking-tighter text-primary text-2xl drop-shadow-[0_0_8px_rgba(255,179,179,0.5)]">VANGUARD COMMAND</h1>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex items-center gap-8 font-label uppercase tracking-widest text-sm text-[#B1C5FF]/60">
+<span class="text-[#00DAF3] drop-shadow-[0_0_5px_#00DAF3]">DEPLOY</span>
+<span class="hover:text-[#00DAF3] transition-all cursor-pointer">SQUADRON</span>
+<span class="hover:text-[#00DAF3] transition-all cursor-pointer">ARSENAL</span>
+<span class="hover:text-[#00DAF3] transition-all cursor-pointer">INTEL</span>
+</div>
+<div class="flex items-center gap-4 border-l border-[#B1C5FF]/20 pl-6">
+<span class="material-symbols-outlined text-secondary cursor-pointer hover:text-tertiary transition-all" data-icon="volume_up">volume_up</span>
+<span class="material-symbols-outlined text-secondary cursor-pointer hover:text-tertiary transition-all" data-icon="settings">settings</span>
+<div class="w-8 h-8 rounded-full border border-primary/50 overflow-hidden bg-surface-container">
+<img alt="Commander Avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1Gqf-f85662gY8Exw13cJ4haLSlAsuGLnj2DeJdpRN6gzeky7YjiZO-kz1R_DTL4ry6hTT9MuhtazYmt5PmRqOwAsoNjmzxFuTpONmEZ0Y-EtglikQxhK6qe9A15zZcIm7DhVffML0DY-3xshwyj9uSzDLhBRWr8E4FChA5XKscs5WVBcvejhX131craChaLCZIjUkyBcoYZU45wwjpDISn1Wmy_J2Ryrnsrr0UQll-jdrUtVgBqbTPoGsOedGRSbNHTUz_TvrgE"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="relative z-10 w-full h-screen flex items-center justify-center px-6 pt-16">
+<div class="max-w-7xl w-full grid grid-cols-12 gap-6 h-full items-center">
+<!-- Left Panel: Credits & Status -->
+<div class="hidden xl:flex col-span-3 flex-col gap-6 self-center">
+<div class="glass-panel p-6 border-l-4 border-primary shadow-xl">
+<div class="flex flex-col gap-1">
+<span class="font-label text-[10px] text-primary/70 tracking-[0.2em] uppercase">Patriot Credits</span>
+<div class="flex items-end gap-2">
+<span class="font-headline text-4xl font-bold text-on-background">12,450</span>
+<span class="font-label text-tertiary text-sm mb-1 uppercase">PC</span>
+</div>
+</div>
+<div class="mt-4 h-1 w-full bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary to-error w-3/4"></div>
+</div>
+<div class="mt-2 flex justify-between font-label text-[10px] text-on-surface-variant/60 uppercase">
+<span>Rank: Colonel</span>
+<span>82% to General</span>
+</div>
+</div>
+<div class="glass-panel p-6 border-l-4 border-secondary/50">
+<span class="font-label text-[10px] text-secondary tracking-[0.2em] uppercase mb-4 block">Audio Command</span>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="graphic_eq">graphic_eq</span>
+<input class="w-full h-1 bg-surface-container-highest appearance-none cursor-pointer accent-tertiary" type="range" value="65"/>
+</div>
+</div>
+</div>
+<!-- Center Console: Deployment -->
+<div class="col-span-12 xl:col-span-6 flex flex-col items-center">
+<div class="glass-panel w-full max-w-2xl border-t border-b border-secondary/20 relative overflow-hidden p-1">
+<!-- Tech Brackets -->
+<div class="absolute top-0 left-0 w-8 h-8 border-t-2 border-l-2 border-tertiary/50"></div>
+<div class="absolute top-0 right-0 w-8 h-8 border-t-2 border-r-2 border-primary/50"></div>
+<div class="absolute bottom-0 left-0 w-8 h-8 border-b-2 border-l-2 border-primary/50"></div>
+<div class="absolute bottom-0 right-0 w-8 h-8 border-b-2 border-r-2 border-tertiary/50"></div>
+<div class="p-8 flex flex-col items-center gap-8">
+<div class="text-center">
+<span class="font-label text-[10px] text-tertiary/80 tracking-[0.4em] uppercase mb-2 block">System Status: Combat Ready</span>
+<h2 class="font-headline text-5xl font-black text-on-background tracking-tighter uppercase italic">Deployment</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 w-full">
+<!-- Primary Action -->
+<button class="tactile-button group relative overflow-hidden flex flex-col items-center justify-center py-8 rounded-sm bg-gradient-to-br from-primary to-primary-container border border-primary/50 shadow-[0_0_20px_rgba(255,179,179,0.2)]">
+<span class="material-symbols-outlined text-4xl mb-2 text-on-primary" data-icon="rocket_launch">rocket_launch</span>
+<span class="font-headline font-bold text-xl text-on-primary">LAUNCH SOLO</span>
+<div class="absolute bottom-0 left-0 h-1 w-full bg-tertiary transform scale-x-0 group-hover:scale-x-100 transition-transform"></div>
+</button>
+<button class="tactile-button group relative overflow-hidden flex flex-col items-center justify-center py-8 rounded-sm bg-gradient-to-br from-secondary to-secondary-container border border-secondary/50">
+<span class="material-symbols-outlined text-4xl mb-2 text-on-secondary" data-icon="groups">groups</span>
+<span class="font-headline font-bold text-xl text-on-secondary">JOIN SQUADRON</span>
+<div class="absolute bottom-0 left-0 h-1 w-full bg-tertiary transform scale-x-0 group-hover:scale-x-100 transition-transform"></div>
+</button>
+<button class="tactile-button group relative overflow-hidden flex flex-col items-center justify-center py-6 rounded-sm bg-surface-container-high border border-outline-variant/30 hover:border-tertiary/50 transition-colors">
+<span class="material-symbols-outlined text-2xl mb-2 text-secondary" data-icon="shield">shield</span>
+<span class="font-label font-bold text-sm tracking-widest text-on-surface">ARSENAL</span>
+</button>
+<button class="tactile-button group relative overflow-hidden flex flex-col items-center justify-center py-6 rounded-sm bg-surface-container-high border border-outline-variant/30 hover:border-tertiary/50 transition-colors">
+<span class="material-symbols-outlined text-2xl mb-2 text-secondary" data-icon="analytics">analytics</span>
+<span class="font-label font-bold text-sm tracking-widest text-on-surface">INTEL</span>
+</button>
+</div>
+<div class="w-full flex items-center gap-4 text-[10px] font-label text-on-surface-variant/40 tracking-[0.2em]">
+<div class="h-[1px] flex-grow bg-outline-variant/20"></div>
+<span>REGION: NA-WEST // SERVER: OLYMPUS-4</span>
+<div class="h-[1px] flex-grow bg-outline-variant/20"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Panel: Leaderboard -->
+<div class="hidden xl:flex col-span-3 flex-col gap-6 self-center">
+<div class="glass-panel overflow-hidden border-r-4 border-tertiary">
+<div class="bg-surface-container-high px-4 py-2 border-b border-outline-variant/20 flex justify-between items-center">
+<span class="font-label text-[10px] text-tertiary font-bold tracking-widest uppercase">Global Feed</span>
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+</div>
+<div class="p-4 flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<span class="font-headline font-bold text-primary italic">01</span>
+<div class="flex flex-col">
+<span class="text-xs font-bold uppercase">X_STRIKER_X</span>
+<span class="text-[9px] text-on-surface-variant/60 font-label">45,902 PTS</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="font-headline font-bold text-secondary italic">02</span>
+<div class="flex flex-col">
+<span class="text-xs font-bold uppercase">LIBERTY_BELLE</span>
+<span class="text-[9px] text-on-surface-variant/60 font-label">42,110 PTS</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="font-headline font-bold text-on-surface-variant italic">03</span>
+<div class="flex flex-col">
+<span class="text-xs font-bold uppercase">EAGLE_EYE_99</span>
+<span class="text-[9px] text-on-surface-variant/60 font-label">38,750 PTS</span>
+</div>
+</div>
+</div>
+<button class="w-full py-2 bg-surface-container-lowest text-[10px] font-label text-secondary uppercase hover:text-tertiary transition-colors">
+                    View Full Rankings
+                </button>
+</div>
+<div class="glass-panel p-4 flex flex-col gap-2">
+<span class="font-label text-[9px] text-on-surface-variant/40 uppercase">Operation Codename</span>
+<span class="font-headline text-lg font-bold text-error tracking-widest uppercase">Iron Justice</span>
+<span class="text-[10px] text-on-surface-variant leading-tight">Objective: Neutralize all high-value targets in the metropolitan sector.</span>
+</div>
+</div>
+</div>
+</main>
+<!-- UI Decor Overlay (Serial IDs) -->
+<div class="fixed bottom-12 right-6 pointer-events-none opacity-20">
+<span class="font-label text-[10px] text-on-surface-variant tracking-[0.3em]">UNIT_ID: 76-V-COMMAND</span>
+</div>
+<div class="fixed top-20 left-6 pointer-events-none opacity-20">
+<span class="font-label text-[10px] text-on-surface-variant tracking-[0.3em]">SYS_VER_4.0.2 // STABLE</span>
+</div>
+</body></html>

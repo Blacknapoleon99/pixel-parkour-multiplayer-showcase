@@ -1,0 +1,198 @@
+{
+  "theme": "canada",
+  "operationTitle": "Operation Maple Shield",
+  "width": 340,
+  "height": 26,
+  "spawn": {
+    "x": 4,
+    "y": 22
+  },
+  "groundSegments": [
+    {
+      "startX": 1,
+      "endX": 338,
+      "depth": 2
+    }
+  ],
+  "platforms": [
+    {
+      "x": 24,
+      "y": 20,
+      "width": 8
+    },
+    {
+      "x": 64,
+      "y": 18,
+      "width": 7
+    },
+    {
+      "x": 108,
+      "y": 19,
+      "width": 8
+    },
+    {
+      "x": 156,
+      "y": 17,
+      "width": 8
+    },
+    {
+      "x": 206,
+      "y": 19,
+      "width": 8
+    },
+    {
+      "x": 250,
+      "y": 18,
+      "width": 7
+    }
+  ],
+  "solidRects": [],
+  "stairs": [],
+  "pits": [],
+  "movingHazards": [],
+  "upperSpikeStrips": [],
+  "launcherPlacements": [
+    {
+      "id": "canada_launcher_1",
+      "tileX": 48,
+      "surfaceRow": 23,
+      "facingRight": true,
+      "attackCooldown": 2.5,
+      "life": 62,
+      "variant": "standard"
+    },
+    {
+      "id": "canada_launcher_2",
+      "tileX": 112,
+      "surfaceRow": 23,
+      "facingRight": false,
+      "attackCooldown": 3.1,
+      "life": 72,
+      "variant": "fishHatch"
+    },
+    {
+      "id": "canada_launcher_3",
+      "tileX": 196,
+      "surfaceRow": 23,
+      "facingRight": true,
+      "attackCooldown": 2.7,
+      "life": 66,
+      "variant": "standard"
+    },
+    {
+      "id": "canada_launcher_4",
+      "tileX": 268,
+      "surfaceRow": 23,
+      "facingRight": false,
+      "attackCooldown": 3,
+      "life": 74,
+      "variant": "fishHatch"
+    }
+  ],
+  "surfaceZones": [
+    {
+      "id": "canada_ice_run",
+      "kind": "ice",
+      "x": 1,
+      "y": 23,
+      "width": 338,
+      "height": 2,
+      "frictionMultiplier": 0.36,
+      "accelerationMultiplier": 0.74
+    }
+  ],
+  "bearRiderPlacements": [],
+  "artPlacements": [
+    {
+      "id": "canada_tree_intro",
+      "assetId": "canada-pine-tree",
+      "assetLabel": "Canada Pine Tree",
+      "assetUrl": "/props/canada/canada-pine-tree.png",
+      "tileX": 10,
+      "tileY": 17,
+      "tileWidth": 7,
+      "tileHeight": 6,
+      "zIndex": 1,
+      "opacity": 1,
+      "flipX": false
+    },
+    {
+      "id": "canada_tree_mid",
+      "assetId": "canada-pine-tree",
+      "assetLabel": "Canada Pine Tree",
+      "assetUrl": "/props/canada/canada-pine-tree.png",
+      "tileX": 88,
+      "tileY": 17,
+      "tileWidth": 7,
+      "tileHeight": 6,
+      "zIndex": 1,
+      "opacity": 1,
+      "flipX": true
+    },
+    {
+      "id": "canada_outpost_1",
+      "assetId": "canada-outpost",
+      "assetLabel": "Canada Forward Outpost",
+      "assetUrl": "/props/canada/canada-outpost.png",
+      "tileX": 128,
+      "tileY": 16,
+      "tileWidth": 6,
+      "tileHeight": 7,
+      "zIndex": 2,
+      "opacity": 1,
+      "flipX": false
+    },
+    {
+      "id": "canada_barrier_mid",
+      "assetId": "canada-warning-barrier",
+      "assetLabel": "Canada Warning Barrier",
+      "assetUrl": "/props/canada/canada-warning-barrier.png",
+      "tileX": 170,
+      "tileY": 19,
+      "tileWidth": 5,
+      "tileHeight": 4,
+      "zIndex": 3,
+      "opacity": 1,
+      "flipX": false
+    },
+    {
+      "id": "canada_tree_ridge",
+      "assetId": "canada-pine-tree",
+      "assetLabel": "Canada Pine Tree",
+      "assetUrl": "/props/canada/canada-pine-tree.png",
+      "tileX": 206,
+      "tileY": 17,
+      "tileWidth": 7,
+      "tileHeight": 6,
+      "zIndex": 1,
+      "opacity": 1,
+      "flipX": false
+    },
+    {
+      "id": "canada_outpost_2",
+      "assetId": "canada-outpost",
+      "assetLabel": "Canada Forward Outpost",
+      "assetUrl": "/props/canada/canada-outpost.png",
+      "tileX": 268,
+      "tileY": 16,
+      "tileWidth": 6,
+      "tileHeight": 7,
+      "zIndex": 2,
+      "opacity": 1,
+      "flipX": true
+    },
+    {
+      "id": "canada_barrier_final",
+      "assetId": "canada-warning-barrier",
+      "assetLabel": "Canada Warning Barrier",
+      "assetUrl": "/props/canada/canada-warning-barrier.png",
+      "tileX": 316,
+      "tileY": 19,
+      "tileWidth": 5,
+      "tileHeight": 4,
+      "zIndex": 3,
+      "opacity": 1,
+      "flipX": true
+    }
+  ]
+}

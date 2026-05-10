@@ -1,0 +1,2 @@
+-- Intentionally empty for now.
+-- Keep local dev deterministic until the live auth/profile path is wired.
